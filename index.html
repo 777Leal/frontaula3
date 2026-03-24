@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aula 03 - Estrutura básicas - pt2</title>
+</head>
+<body>
+    <h1>Criando meu primeiro formulário</h1>
+
+<!-- Formulário de Cadastro -->
+    <form action="">
+        <h2>Cadastro de informações pessoais: </h2>
+
+        <p>Digite seu Nome e Sobrenome</p>
+
+        <label for="nome_sobrenome">Nome e Sobrenome:</label>
+        <input type="text" name="nome_sobrenome" placeholder="Ex.: Leal Gustavo">
+
+        <p>Selecione o seu gênero:</p>
+        <input type="radio" name="genero" value="M">
+        <label for="genero">Masculino.</label> <br>
+
+        <input type="radio" name="genero" value="F">
+        <label for="genero">Feminino.</label> <br>
+
+        <input type="radio" name="genero" value="O">
+        <label for="genero">Outro.</label> <br>
+
+        <p>Selecione o meio de transporte que usas:</p>
+        <input type="checkbox" name="transporte" value="carro">
+        <label for="transporte">Carro.</label> <br>
+
+        <input type="checkbox" name="transporte" value="moto">
+        <label for="transporte">Moto.</label> <br>
+
+        <input type="checkbox" name="transporte" value="onibus">
+        <label for="transporte">Ônibus.</label> <br>
+
+        <input type="checkbox" name="transporte" value="bicicleta">
+        <label for="transporte">Bicicleta.</label> <br>
+
+        <input type="checkbox" name="transporte" value="metro">
+        <label for="transporte">Metrô.</label> <br>
+
+        <p>Selecione o seu tamanho de camisa:</p>
+        <select name="tamanho_camisa">
+            <option value="P">Pequeno</option>
+            <option value="M">Médio</option>
+            <option value="G">Grande</option>
+        </select>
+
+        <fieldset>
+            <legend>Aceite os termos de condição:</legend>
+            <input type="checkbox" name="aceite" value="ok" required>
+            <label for="aceite">Aceito todos os termos.</label>
+        </fieldset>
+
+        <br>
+        <button type="submit">Enviar</button>
+        <button type="reset">Limpar</button>
+    </form>
+
+    <img src="img/horse-run.gif" alt="cavalo" width="250px">
+
+    <a href="https://www.fiap.com.br" target="_blank">
+        <img src="img/logofiap.png" alt="logo fiap" width="128px">
+    </a>
+
+    <iframe width="560" height="315" src="https://www.youtube.com/embed/AI4H6BBX6ww?si=xHZqV2ltteUtKlQh" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+    <fieldset>
+            <legend>Informações Pessoais:</legend>
+
+            <p>Gênero:</p>
+        <input type="radio" name="genero" value="M">
+        <label for="genero">Masculino.</label>
+
+        <input type="radio" name="genero" value="F">
+        <label for="genero">Feminino.</label>
+
+        <input type="radio" name="genero" value="O">
+        <label for="genero">Outro.</label> <br><br>
+
+        <label for="nome_sobrenome">Nome e Sobrenome:</label>
+        <input type="text" name="nome_sobrenome" placeholder="Ex.: Leal Gustavo">
+
+        <p>Tamanho:</p>
+        <select name="tamanho_camisa">
+            <option value="P">Pequeno</option>
+            <option value="M">Médio</option>
+            <option value="G">Grande</option>
+        </select> <br><br>
+
+        <button type="submit">Enviar</button>
+        </fieldset>
+</body>
+</html>
